@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor {
+    display: flex;
+    width: 900px;
+    height: 500px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.lado-azul {
+    background-color: #2563eb;
+    color: white;
+    padding: 50px;
+    width: 50%;
+}
+
+.lado-azul h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid white;
+    padding-bottom: 10px;
+    width: fit-content;
+}
+
+.lado-azul p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.lado-azul button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.lado-azul button:hover {
+    background-color: white;
+    color: #2563eb;
+}
+
+.lado-blanco {
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.lado-blanco h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 8px;
+    width: fit-content;
+}
+
+.lado-blanco input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.boton-login {
+    width: 100%;
+    padding: 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-login:hover {
+    background-color: #1e5bc6;
+}
